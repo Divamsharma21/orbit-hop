@@ -9,13 +9,28 @@
 <body>
 <canvas id="game"></canvas>
 <div id="score">0</div>
+<div id="board" hidden></div>
 <button id="mute" aria-label="Mute">🔊</button>
 <div id="screen"><div id="card">
   <h1 id="title">Orbit Hop</h1>
   <p id="msg">Tap to let go. Catch the next planet.<br>Aim through the middle for a combo.</p>
   <p id="goal"></p>
+  <p id="daily"></p>
+  <input id="name" maxlength="12" placeholder="Your ranking name" aria-label="Your ranking name">
+  <div id="skins"></div>
   <button id="start">Play</button>
+  <button id="battle">Battle a friend</button>
+  <ol id="ranks"></ol>
+</div></div>
+<div id="setup" class="overlay" hidden><div class="card">
+  <h2>Who’s playing?</h2>
+  <input id="p1" maxlength="12" placeholder="Player 1 name" aria-label="Player 1 name">
+  <input id="p2" maxlength="12" placeholder="Player 2 name" aria-label="Player 2 name">
+  <p id="warn"></p>
+  <button id="go">Start battle</button>
+  <button id="back">Back</button>
 </div></div>
 <script src="game.js"></script>
 </body>
 </html>
+
